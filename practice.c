@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main()
+{
+  int n,i,j,count;
+  printf("Enter Array : ");
+  scanf("%d",&n);
+
+  int arr[n], visited[n];
+  for(i = 0; i < n; i++)
+  {
+    scanf("%d",&arr[i]);
+    visited[i] = 0;
+  }
+  for(i = 0;i < n;i++)
+  {
+    if(visited[i] == 1)
+    continue = 1;
+    count = 1;
+    for(j -)
+  }
+}

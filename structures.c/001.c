@@ -7,6 +7,8 @@ struct student
     char address[50];
 };
 
+
+
 void print(struct student);
 int main()
 {

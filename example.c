@@ -58,7 +58,7 @@ int main()
     }
     return 0;
 }*/
-#include<stdio.h>
+/*#include<stdio.h>
 int main()
 {
     char str1[100],str2[100];
@@ -83,4 +83,13 @@ else
 {
     printf("Entered Strings are not equal");
 }
+*/
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+    char str[100];
+    printf("Enter the string : ");
+    scanf("%[^\n]", str);
+    
 }
